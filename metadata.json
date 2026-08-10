@@ -1,0 +1,6 @@
+{
+  "name": "A1 CUTZ",
+  "description": "A1 CUTZ is a local barber in Belmont NSW offering fades, men's haircuts, beard trims, shaves, children's cuts and professional grooming. Call 0423 655 030.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
